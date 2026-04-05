@@ -14,7 +14,7 @@ import myPhoto from "./assets/me.jpg";
 import resumePdf from "./assets/resume.pdf";
 import onboardingImg from "./assets/onboarding.jpg";
 import cicdImg from "./assets/cicd.jpg";
-
+//
 // ===== профиль =====
 const PROFILE = {
   name: "Евгений Малаховский",
