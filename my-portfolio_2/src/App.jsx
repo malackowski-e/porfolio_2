@@ -18,20 +18,20 @@ import cicdImg from "./assets/cicd.jpg";
 // ===== профиль =====
 const PROFILE = {
   name: "Евгений Малаховский",
-  // <-- заменил на Project Manager
-  tagline: "Project Manager · Планирование · Сроки · Риски · Результат · QA lead",
+  // <-- акцент на SDET + PM
+  tagline: "SDET · QA Automation · API/UI/E2E · CI/CD · Test Strategy · PM",
   headshotUrl: myPhoto,
-  telegram: "https://t.me/malik_eng",
-  location: "Россия · Готова к удалёнке",
+  telegram: "https://t.me/evg_malik",
+  location: "Россия · Готов к удалёнке",
   rightNow:
-    "Project Manager в компании CCC IS в городе Chicago USA: планирую и веду проекты от инициации до внедрения. Управляю ресурсами, сроками и рисками, синхронизирую команды и стейкхолдеров.",
+    "Senior SDET в компании CCC IS в Chicago USA: развиваю автоматизацию тестирования, повышаю качество релизов и помогаю командам выстраивать надёжные процессы. По совмещению беру PM-задачи: синхронизацию команд, приоритизацию, сроки и риски.",
   mission:
-    "Превращать цели бизнеса в чёткие планы, обеспечивать прозрачную коммуникацию и поставлять ценность итеративно.",
+    "Строить надёжные процессы качества: от тест-стратегии и автоматизации до прозрачной коммуникации, чтобы команда выпускала изменения быстрее и безопаснее.",
   principles: [
-    "Прозрачность статусов и рисков",
-    "План → Декомпозиция → Приоритеты",
-    "Итерации и ранние демонстрации",
-    "Чёткие договорённости и ожидания",
+    "Качество должно быть измеримым и прозрачным",
+    "Автоматизирую то, что даёт реальную ценность",
+    "Ранний фидбек снижает стоимость ошибок",
+    "Сильный процесс = качество + скорость + предсказуемость",
   ],
   social: { linkedin: "https://www.linkedin.com/in/evgeni-malackowski/" },
 };
@@ -39,19 +39,19 @@ const PROFILE = {
 // ===== кейсы =====
 const CASE_STUDIES = [
   {
-    title: "Сократили длительность релизного цикла на 30%",
+    title: "Ускорили релизный цикл и сделали качество предсказуемым",
     blurb:
-      "Собрали дорожную карту, внедрили план квартала, выстроили релизный ритм и статусы. В итоге — быстрее поставка и предсказуемость.",
+      "Выстроили автоматизацию, усилили регрессию и сделали процесс релизов прозрачнее. В итоге — меньше ручной рутины, быстрее обратная связь и стабильнее поставка.",
     image: onboardingImg,
-    tags: ["Roadmap", "Сроки", "Коммуникации"],
+    tags: ["SDET", "Automation", "Release Quality"],
      link: "https://www.cccis.com/", 
   },
   {
-    title: "Запустили CI/CD-практики и синхрон QA ↔ Dev",
+    title: "Запустили CI/CD и усилили связку QA ↔ Dev",
     blurb:
-      "Перепланировали процесс, определили критерии готовности, настроили три этапа тестирования и визуальный контроль релиза.",
+      "Настроили pipeline, определили quality gates, усилили API/UI-проверки и сделали релизы более контролируемыми для QA и разработки.",
     image: cicdImg,
-    tags: ["Процесс", "Качество", "Релизы"],
+    tags: ["CI/CD", "QA", "Delivery"],
     link: "https://codikup.com/",
   },
 ];
@@ -59,9 +59,9 @@ const CASE_STUDIES = [
 // ===== материалы =====
 const RESOURCES = [
   {title: "Моё резюме (PDF)", link: resumePdf },
-  { title: "Шаблон проектного плана (Lean)", link: "https://weeek.net/ru/blog/lean-canvas" },
-  { title: "RACI + RAID — быстрые шаблоны", link: "https://www.atlassian.com/ru/software/confluence/templates/raci-chart" },
-  { title: "Как вести еженедельные проектные статусы", link: "https://weeek.net/ru/blog/project-status-report" },
+  { title: "Тест-стратегия: что важно продумать заранее", link: "https://habr.com/ru/companies/true_engineering/articles/428053/" },
+  { title: "RACI + RAID — полезно для PM-задач", link: "https://www.atlassian.com/ru/software/confluence/templates/raci-chart" },
+  { title: "Как держать качество и статус релиза под контролем", link: "https://www.stickyminds.com/article/high-standards-vs-deadlines-how-maintain-quality-under-product-release-pressure" },
 ];
 
 // ========================== APP ==========================
@@ -140,7 +140,7 @@ function Hero({ subtle, subtle2, border }) {
           transition={{ duration: 0.5 }}
           className="text-3xl md:text-5xl font-extrabold leading-tight bg-gradient-to-r from-fuchsia-500 to-sky-500 bg-clip-text text-transparent"
         >
-          Управление проектами с прогнозируемым результатом
+          SDET, который строит качество и помогает двигать delivery
         </motion.h1>
         <p className={`mt-4 text-lg ${subtle}`}>
           Привет, я {PROFILE.name}. {PROFILE.tagline}
@@ -187,9 +187,9 @@ function RightNow({ subtle }) {
     <section className="py-10" id="now">
       <h2 className="text-2xl font-bold">Сейчас</h2>
       <ul className={`mt-4 list-disc pl-5 space-y-2 ${subtle}`}>
-        <li>Квартальное и месячное планирование: цели, метрики, зависимости.</li>
-        <li>Еженедельные статусы: риски, блокеры, решения, коммуникация со стейкхолдерами.</li>
-        <li>Декомпозиция, приоритизация, визуализация прогресса и контроль сроков.</li>
+        <li>Развиваю UI/API/E2E автоматизацию и поддерживаю стабильную регрессию.</li>
+        <li>Работаю с quality gates, CI/CD, отчётностью и прозрачностью качества для команды.</li>
+        <li>По совмещению веду PM-часть: синхронизацию людей, приоритеты, риски и сроки.</li>
       </ul>
     </section>
   );
@@ -247,7 +247,7 @@ function Mission({ border }) {
         style={{ willChange: "opacity, transform, box-shadow" }}
       >
         <h2 className="text-2xl font-bold">
-          Хороший проект — это прозрачность и ритм
+          Хорошая инженерия — это качество, прозрачность и ритм
         </h2>
 
         <p className="mt-3 text-neutral-300 max-w-3xl">
@@ -275,10 +275,11 @@ function TechStackCloud() {
   const ITEMS = useMemo(
     () => [
       "Windows","Linux","macOS","Jira","Confluence","Azure DevOps Boards",
-      "MS Office","Google Docs","Notion","GitHub","GitLab","Docker","Kubernetes",
+      "MS Office","Selenium Grid","Notion","GitHub","GitLab","Docker","Kubernetes",
       "YAML","SQL","PostgreSQL","MySQL","Swagger","Postman","Insomnia",
       "Selenium","Playwright","JUnit","TestNG","Robot Framework","Spectron",
-      "RestAssured","Jenkins","Nexus","Figma","Miro board","Lucidchart",
+      "RestAssured","Jenkins","Nexus","Java","Miro board","Lucidchart",
+      "Gradle","Shell","Kafka","Kibana","SOAP UI","Cucumber",
     ],
     []
   );
@@ -419,7 +420,7 @@ function LatestWork({ border }) {
   return (
     <section className="py-10" id="work">
       <div className="flex items-end justify-between">
-        <h2 className="text-2xl font-bold">Последние проекты</h2>
+        <h2 className="text-2xl font-bold">Последние кейсы</h2>
         <a href="#" className="text-sm underline">Все кейсы</a>
       </div>
 
@@ -463,45 +464,45 @@ function LatestWork({ border }) {
 function HowIWork() {
   const steps = [
     {
-      title: "Инициация и цели",
+      title: "Качество и стратегия",
       Icon: Rocket,
-      text: "Цели, KPI/метрики успеха, границы и ожидания стейкхолдеров.",
+      text: "Тест-стратегия, зоны риска, критерии качества и ожидания от релиза.",
       gradient: "from-fuchsia-500/20 via-fuchsia-500/10 to-transparent",
       ring: "ring-fuchsia-500/30",
       iconColor: "text-fuchsia-400",
       iconBg: "bg-fuchsia-500/10",
     },
     {
-      title: "План и команда",
+      title: "Автоматизация и команда",
       Icon: Users,
-      text: "Декомпозиция, зависимости, ресурсы, календарный план и коммуникации.",
+      text: "Фреймворки, покрытие, поддержка тестов, синхрон QA ↔ Dev ↔ Product.",
       gradient: "from-sky-500/20 via-sky-500/10 to-transparent",
       ring: "ring-sky-500/30",
       iconColor: "text-sky-400",
       iconBg: "bg-sky-500/10",
     },
     {
-      title: "Контроль и качество",
+      title: "Контроль качества",
       Icon: FlaskConical,
-      text: "Контроль сроков/рисков, критерии готовности, демо и обратная связь.",
+      text: "API/UI/E2E проверки, стабильность регрессии, quality gates и обратная связь по рискам.",
       gradient: "from-emerald-500/20 via-emerald-500/10 to-transparent",
       ring: "ring-emerald-500/30",
       iconColor: "text-emerald-400",
       iconBg: "bg-emerald-500/10",
     },
     {
-      title: "Внедрение и релизы",
+      title: "CI/CD и релизы",
       Icon: Zap,
-      text: "Поэтапные релизы, план внедрения, сопровождение и готовность команд.",
+      text: "Интеграция автотестов в pipeline, контроль релизов и снижение ручной нагрузки.",
       gradient: "from-violet-500/20 via-violet-500/10 to-transparent",
       ring: "ring-violet-500/30",
       iconColor: "text-violet-400",
       iconBg: "bg-violet-500/10",
     },
     {
-      title: "Ретро и масштабирование",
+      title: "Улучшения и PM-sync",
       Icon: Sparkles,
-      text: "Уроки проекта, улучшения процесса, масштабирование практик.",
+      text: "Ретро, приоритизация улучшений, коммуникация со стейкхолдерами и масштабирование практик.",
       gradient: "from-amber-500/20 via-amber-500/10 to-transparent",
       ring: "ring-amber-500/30",
       iconColor: "text-amber-400",
@@ -624,7 +625,7 @@ function ShallWe({ border, cardBg }) {
         <div>
           <h2 className="text-2xl font-bold">Пообщаемся?</h2>
           <p className="mt-3 text-neutral-300">
-            Обсудим запуск/реорганизацию проекта, настройку статусов и ритмов, внедрение практик.
+            Обсудим автоматизацию тестирования, качество релизов, CI/CD-практики и, при необходимости, PM-сопровождение процессов.
           </p>
           <div className="mt-6 flex gap-3 flex-wrap">
             <a
@@ -644,7 +645,7 @@ function ShallWe({ border, cardBg }) {
         <div className={`${cardBg} border ${border} rounded-2xl p-5`}>
           <h3 className="font-semibold">Что изучаю сейчас</h3>
           <p className="mt-2 text-sm text-neutral-400">
-            Прокачиваю технические навыки, чтобы лучше управлять сложными проектами.
+            Усиливаю техническую глубину в SDET-направлении и поддерживаю PM-компетенции там, где это полезно команде.
           </p>
           <ul className="mt-3 text-xs text-neutral-400 list-disc pl-5">
             <li>Kubernetes (оркестрация контейнеров)</li>
